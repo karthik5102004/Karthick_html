@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <!-- <input type="text" id="name" onkeyup="fun1()">-->
+   <!-- <div id="one" onmouseover="Mouseover()" onmouseout="Mouseover"></div>sample-->
+   <!-- <input type="text" name="" id="one" placeholder="Enter the name">-->
+    <div id="one">sample</div>
+    <p id="two"></p>
+    <script>
+      /*  function fun1(){
+            let a=document.getElementById("name")
+            a.value=a.value.toUpperCase();
+        }*/
+       /* function Mouseover(){
+            var a=document.getElementById("one")
+            a.style.backgroundColor='red'
+        }
+       function MouseOut(){
+            var a=document.getElementById("one")
+            a.style.backgroundColor='yellow'
+        } */
+       
+      /* var a=document.getElementById("one")
+       var b=document.getElementById("two")
+       a.addEventListener("input",function(){
+       b.textContent='your name ${event.value}'
+       })*/
+
+       var a=document.getElementById("one")
+       var b=document.getElementById("two")
+       a.addEventListener("dblclick",function(){
+         b.textContent="double clicked"
+         a.style.backgroundColor="green"
+        
+       })
+       a.addEventListener("mouseover",function(){
+        a.style.backgroundColor="red"
+       })
+
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,146 @@
+#navbar{
+   position: sticky; 
+   top: 0;
+   left: 0;
+   z-index: 100;
+   padding: .5px 5px;
+   box-shadow: .10px 10px 30px rgba(0, 0, 0, .5);
+   background-color: black;
+   
+}
+.navbar .navbar-brand{
+    font-size: 30px;
+    font-weight: bolder;
+    color: orangered !important;
+}
+#navbarSupportedContent a{
+    color: red;
+    border-bottom: 2px solid transparent;
+    font-size: 3opx;
+    font-weight: 900;
+}
+#navbarSupportedContent a:hover{
+    border-bottom: 2px solid royalblue;
+
+}
+#navbarSupportedContent button{
+   background-color: red; 
+   border-radius: 5px;
+}
+section{
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/*home*/
+
+#home{
+     background: url(food.jpg);
+    background-size: cover;
+    background-position: center;
+    flex-direction: column;
+
+}
+#home h1{
+    font-size: 50px;
+    color: black;
+    letter-spacing: 2px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; 
+    text-shadow: 0px 1px 0px grey,
+                 0px 2px 0px grey,
+                 0px 3px 0px grey,
+                 0px 4px 0px grey,
+                 0px 5px 0px grey,
+                 0px 6px 0px grey,
+                 0px 7px 0px grey;
+                 
+                 
+
+}
+#home p{
+     font-size: 30px;
+     color: orangered !important;
+     
+     
+}
+#home .input-group{
+    width: 40%;
+    height: 45px;
+}
+.signin{
+    background-color: red !important;
+    color: white !important;
+    box-shadow: 2px 4px 5px rgba(0, 0, 0, .3);
+}
+
+#Menu{
+    background : #e5e5e5;
+}
+#Menu h1{
+    font-size: 50px;
+    letter-spacing: 2px;
+    font-weight: 700;
+    color: red;
+
+}
+#Menu img{
+    width: 200px;
+    height:200px;
+}
+.card{
+    width: 250px;
+    height: 300px;
+    background: white !important;
+    border:none !important;
+    box-shadow: 15px 20px 20px rgba(0, 0, 0, .3), 
+                inset 4px 4px 10px white;
+    border-radius: 20px !important;
+    overflow: hidden;
+    justify-content: center;
+    align-items: center; 
+    margin: 20px 60px;
+    transition: .2s;          
+}
+
+.card-hover{  
+                
+   box-shadow: inset 5px 5px 10 rgba(0, 0, 0, .3),
+               inset -4px -4px 10px white;
+               transition: .2s;
+}
+
+#contact{
+    border-radius: 3px;
+    color: red;
+     background: #e5e5e5;
+    
+}
+
+#contact h2{
+     font-weight: 700;
+     font-size: 50px;
+}
+
+#about h1{
+    font-weight: 700;
+    font-size: 50px;
+    color: red;
+}
+
+footer{
+    width: 100%;
+    height: 30px;
+    background: rgba(0, 0, 0, .8);
+    margin-top: -30px;
+    text-align: center;
+    color: white;
+    padding: 3px;
+}
+
+
+
+
+
